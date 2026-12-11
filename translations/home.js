@@ -1,0 +1,52 @@
+/* Texts of index.html. Same keys in `fr` and `en`.
+   {name}, {ownerName}, {email}... are filled from SITE in layout.js. */
+window.PAGE_TRANSLATIONS = {
+    "fr": {
+        "home.hero.status": "Disponible pour de nouveaux projets",
+        "home.hero.h1": "Transformer les idées en réalité.",
+        "home.hero.lead": "Bonjour, moi c'est Nolann. Je suis développeur et j'aime créer des applications, des sites web et des expériences interactives.",
+        "home.hero.p1": "J'aime transformer des idées en projets fonctionnels, réfléchis et soignés. Que ce soit développer une application pour simplifier le quotidien, construire un site web ou expérimenter quelque chose de totalement nouveau, j'aime explorer les possibilités et leur donner vie par le code.",
+        "home.hero.p2": "Mon approche mêle curiosité, résolution de problèmes et un réel intérêt pour comprendre comment les choses fonctionnent.",
+        "home.what.eyebrow": "02 · Ce que je fais",
+        "home.what.h2": "Ce que je peux vous aider à construire",
+        "home.what.card1.title": "Développement web",
+        "home.what.card1.text": "Des sites web et des applications web conçus pour être fonctionnels, accessibles et agréables à utiliser.",
+        "home.what.card2.title": "Développement d'applications",
+        "home.what.card2.text": "Des applications sur mesure, pensées autour de besoins précis, des outils métier pratiques aux solutions plus spécialisées.",
+        "home.what.card3.title": "Développement créatif",
+        "home.what.card3.text": "Des projets personnels, des expériences interactives et des expérimentations techniques guidées par la curiosité et la créativité.",
+        "home.philosophy.eyebrow": "03 · Philosophie",
+        "home.philosophy.h2": "La curiosité guide la création.",
+        "home.philosophy.p1": "Je crois qu'un bon développement commence par la compréhension du problème. Chaque projet a ses propres exigences, ses défis et ses possibilités, et j'aime trouver la bonne manière d'aborder chacun d'eux.",
+        "home.philosophy.p2": "J'explore sans cesse de nouvelles technologies, j'apprends de nouvelles techniques et je cherche à améliorer ce que je crée. J'apprécie les solutions propres, les fonctionnalités concrètes et la liberté d'expérimenter de nouvelles idées.",
+        "home.invitation.eyebrow": "04 · Invitation",
+        "home.invitation.h2": "Une idée en tête ?",
+        "home.invitation.p1": "Que vous ayez un projet précis en tête ou seulement le début d'une idée, je serai ravi d'en entendre parler.",
+        "home.invitation.p2": "Je suis ouvert aux missions freelance, aux collaborations et aux projets intéressants. Discutons de ce que nous pourrions construire ensemble.",
+        "home.invitation.cta": "Me contacter"
+    },
+    "en": {
+        "home.hero.status": "Available for new projects",
+        "home.hero.h1": "Building ideas into reality.",
+        "home.hero.lead": "Hi, I'm Nolann. I'm a developer passionate about creating applications, websites and interactive experiences.",
+        "home.hero.p1": "I enjoy turning ideas into functional, thoughtful and well-crafted projects. Whether it's developing an application to simplify everyday tasks, building a website or experimenting with something entirely new, I like exploring possibilities and bringing them to life through code.",
+        "home.hero.p2": "My approach combines curiosity, problem-solving and a genuine interest in understanding how things work.",
+        "home.what.eyebrow": "02 · What I do",
+        "home.what.h2": "What I can help you build",
+        "home.what.card1.title": "Web Development",
+        "home.what.card1.text": "Websites and web applications designed to be functional, accessible and pleasant to use.",
+        "home.what.card2.title": "Application Development",
+        "home.what.card2.text": "Custom applications built around specific needs, from practical business tools to more specialized solutions.",
+        "home.what.card3.title": "Creative Development",
+        "home.what.card3.text": "Personal projects, interactive experiences and technical experiments driven by curiosity and creativity.",
+        "home.philosophy.eyebrow": "03 · Philosophy",
+        "home.philosophy.h2": "Curiosity drives creation.",
+        "home.philosophy.p1": "I believe good development starts with understanding the problem. Every project has its own requirements, challenges and possibilities, and I enjoy finding the right way to approach each one.",
+        "home.philosophy.p2": "I'm always exploring new technologies, learning new techniques and looking for ways to improve what I create. I value clean solutions, practical functionality and the freedom to experiment with new ideas.",
+        "home.invitation.eyebrow": "04 · Invitation",
+        "home.invitation.h2": "Have an idea in mind?",
+        "home.invitation.p1": "Whether you have a precise project in mind or just the beginning of an idea, I'd be happy to hear about it.",
+        "home.invitation.p2": "I'm open to freelance opportunities, collaborations and interesting projects. Let's discuss what we could build together.",
+        "home.invitation.cta": "Get in touch"
+    }
+};

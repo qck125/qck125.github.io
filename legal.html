@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="robots" content="noindex, nofollow"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta content="Placeholder name, applications et sites web sur demande." name="description"/>
+    <meta content="#f7f5f0" name="theme-color"/>
+    <link href="./style.css" rel="stylesheet"/>
+    <link href="./effects.css" rel="stylesheet"/>
+    <!-- Order matters: layout.js, this page's texts, i18n.js, then the effects -->
+    <script src="layout.js" defer></script>
+    <script src="translations/legal.js" defer></script>
+    <script src="i18n.js" defer></script>
+    <script src="backgroundBlobs.js" defer></script>
+    <script src="highlightingText.js" defer></script>
+    <script src="effects.js" defer></script>
+    <title>Placeholder name - mentions légales</title>
+</head>
+
+<body data-page="legal">
+    <div class="darkblue-bg">
+        <canvas id="background"></canvas>
+    </div>
+    <div class="blur-bg">
+        <div class="contentWrapper">
+            <div class="greyLayer"></div>
+            <div class="highlightingLight"></div>
+            <div class="contentWrapper2">
+
+                <header class="site-header" id="site-header"></header>
+
+                <main class="page legal">
+                    <!-- Texts come from translations/legal.js -->
+                    <h1 class="highlightingText" data-i18n="legal.title"></h1>
+                    <p class="highlightingText" data-i18n="legal.intro"></p>
+                    <h2 class="highlightingText" data-i18n="legal.publisher.h"></h2>
+                    <dl class="info">
+                        <dt class="highlightingText" data-i18n="legal.l.brand"></dt>
+                        <dd class="highlightingText" data-site="name"></dd>
+                        <dt class="highlightingText" data-i18n="legal.l.owner"></dt>
+                        <dd class="highlightingText" data-site="ownerName"></dd>
+                        <dt class="highlightingText" data-i18n="legal.l.status"></dt>
+                        <dd class="highlightingText" data-site="legalStatus"></dd>
+                        <dt class="highlightingText" data-i18n="legal.l.address"></dt>
+                        <dd class="highlightingText" data-site="address"></dd>
+                        <dt class="highlightingText" data-i18n="legal.l.email"></dt>
+                        <dd class="highlightingText" data-site="email"></dd>
+                        <dt class="highlightingText" data-i18n="legal.l.phone"></dt>
+                        <dd class="highlightingText" data-site="phone"></dd>
+                        <dt class="highlightingText" data-i18n="legal.l.registration"></dt>
+                        <dd class="highlightingText" data-site="registration"></dd>
+                        <dt class="highlightingText" data-i18n="legal.l.vat"></dt>
+                        <dd class="highlightingText" data-site="vat"></dd>
+                        <dt class="highlightingText" data-i18n="legal.l.director"></dt>
+                        <dd class="highlightingText" data-site="publicationDirector"></dd>
+                    </dl>
+                    <h2 class="highlightingText" data-i18n="legal.host.h"></h2>
+                    <dl class="info">
+                        <dt class="highlightingText" data-i18n="legal.l.name"></dt>
+                        <dd class="highlightingText" data-site="hostName"></dd>
+                        <dt class="highlightingText" data-i18n="legal.l.address"></dt>
+                        <dd class="highlightingText" data-site="hostAddress"></dd>
+                        <dt class="highlightingText" data-i18n="legal.l.phone"></dt>
+                        <dd class="highlightingText" data-site="hostPhone"></dd>
+                    </dl>
+                    <h2 class="highlightingText" data-i18n="legal.mediation.h"></h2>
+                    <p class="highlightingText" data-i18n="legal.mediation.text"></p>
+                    <dl class="info">
+                        <dt class="highlightingText" data-i18n="legal.l.name"></dt>
+                        <dd class="highlightingText" data-site="mediatorName"></dd>
+                        <dt class="highlightingText" data-i18n="legal.l.address"></dt>
+                        <dd class="highlightingText" data-site="mediatorAddress"></dd>
+                        <dt class="highlightingText" data-i18n="legal.l.website"></dt>
+                        <dd class="highlightingText" data-site="mediatorWebsite"></dd>
+                    </dl>
+                    <h2 class="highlightingText" data-i18n="legal.ip.h"></h2>
+                    <p class="highlightingText" data-i18n="legal.ip.text"></p>
+                    <h2 class="highlightingText" data-i18n="legal.liability.h"></h2>
+                    <p class="highlightingText" data-i18n="legal.liability.text"></p>
+                    <p class="highlightingText" data-i18n="legal.liability.links"></p>
+                    <h2 class="highlightingText" data-i18n="legal.data.h"></h2>
+                    <p class="highlightingText" data-i18n="legal.data.text"></p>
+                    <div class="inline-links"><a class="inline-link highlightingText" href="privacy.html" data-i18n="footer.privacy"></a></div>
+                    <h2 class="highlightingText" data-i18n="legal.law.h"></h2>
+                    <p class="highlightingText" data-i18n="legal.law.text"></p>
+                    <p class="highlightingText" data-i18n="legal.updated"></p>
+                    <p class="highlightingText" data-i18n="legal.note"></p>
+                </main>
+
+                <footer class="site-footer" id="site-footer"></footer>
+
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

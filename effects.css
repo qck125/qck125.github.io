@@ -1,0 +1,134 @@
+/* ================================================================== */
+/*  Ambient effects: lit grid, embers, progress bar, small animations  */
+/*  Created / driven by effects.js. Everything here is decoration:     */
+/*  nothing moves the real text (the text cutouts must stay in place). */
+/* ================================================================== */
+
+/* ---------- Lit grid: the dots light up around the cursor ---------- */
+
+.surface-fx {
+    position: absolute;
+    inset: 0;
+    z-index: 2; /* above the navy surface, below the text */
+    pointer-events: none;
+
+    background:
+        /* warm pool of light on the surface */
+        radial-gradient(circle 360px at var(--light-x, 50%) var(--light-y, 50%),
+            rgba(255, 150, 60, 0.15), transparent 72%),
+        /* the bright dots (same 26px grid as the faint ones in style.css) */
+        radial-gradient(rgba(255, 208, 135, 0.9) 1.1px, transparent 1.9px) 0 0 / 26px 26px;
+
+    /* Visible only (1) around the light AND (2) on the navy surface: the second
+       mask is the text-cutout mask, so the dots never land on the letters. */
+    -webkit-mask-image:
+        radial-gradient(circle 330px at var(--light-x, 50%) var(--light-y, 50%),
+            #000 0%, rgba(0, 0, 0, 0.55) 45%, transparent 100%),
+        var(--panel-mask);
+    mask-image:
+        radial-gradient(circle 330px at var(--light-x, 50%) var(--light-y, 50%),
+            #000 0%, rgba(0, 0, 0, 0.55) 45%, transparent 100%),
+        var(--panel-mask);
+
+    -webkit-mask-size: 100% 100%, 100% 100%;
+    mask-size: 100% 100%, 100% 100%;
+
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+
+    -webkit-mask-composite: source-in;
+    mask-composite: intersect;
+}
+
+/* On phones the text is bigger and tighter: keep the lit grid subtle */
+@media (max-width: 720px) {
+    .surface-fx { opacity: 0.55; }
+}
+
+/* ---------- Embers: tiny sparks slowly rising ---------- */
+
+.embers {
+    position: fixed;
+    inset: 0;
+    z-index: 6;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.ember {
+    position: absolute;
+    left: var(--x);
+    bottom: -14px;
+    width: var(--size);
+    height: var(--size);
+    border-radius: 50%;
+    opacity: 0;
+
+    background: radial-gradient(circle, #fff1c2 0%, #ffb347 55%, rgba(255, 140, 30, 0) 72%);
+    box-shadow: 0 0 8px 2px rgba(255, 150, 50, 0.5);
+
+    /* transform + opacity only: smooth and cheap (runs on the GPU) */
+    animation: ember-rise var(--duration) linear var(--delay) infinite;
+}
+
+@keyframes ember-rise {
+    0%   { transform: translate3d(0, 0, 0) scale(0.6); opacity: 0; }
+    12%  { opacity: var(--strength); }
+    75%  { opacity: var(--strength); }
+    100% { transform: translate3d(var(--sway), -112vh, 0) scale(1); opacity: 0; }
+}
+
+/* ---------- Reading progress (like an XP bar) ---------- */
+
+.xp-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    z-index: 20;
+    pointer-events: none;
+
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+
+    background: linear-gradient(90deg, #ffd740, #ff8c1e 55%, #eb3723);
+    box-shadow: 0 0 12px rgba(255, 140, 30, 0.8);
+}
+
+/* ---------- Small living details ---------- */
+
+/* The logo dot breathes */
+.brand-dot {
+    animation: dot-breathe 3.2s ease-in-out infinite;
+}
+
+@keyframes dot-breathe {
+    0%, 100% { box-shadow: 0 0 8px rgba(255, 140, 30, 0.55); }
+    50%      { box-shadow: 0 0 16px 3px rgba(255, 170, 60, 0.85); }
+}
+
+/* Menu underline: same warm gradient as the rest */
+.nav-link[aria-current="page"],
+.lang-btn[aria-pressed="true"] {
+    border-image: linear-gradient(90deg, #ffd740, #ff8c1e) 1;
+}
+
+/* Header and footer separators fade at the ends */
+.site-header,
+.site-footer {
+    border-image: linear-gradient(90deg, transparent, rgba(255, 190, 110, 0.4) 18%, rgba(255, 190, 110, 0.4) 82%, transparent) 1;
+}
+
+.footer-bottom {
+    border-image: linear-gradient(90deg, transparent, rgba(197, 231, 241, 0.25) 18%, rgba(197, 231, 241, 0.25) 82%, transparent) 1;
+}
+
+/* ---------- Reduced motion: no ambient animation at all ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+    .embers { display: none; }
+    .brand-dot,
+    .status-dot,
+    .cta { animation: none !important; }
+}

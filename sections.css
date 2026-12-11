@@ -1,0 +1,285 @@
+/* ================================================================== */
+/*  Content blocks of the Home and About pages                         */
+/*  (hero, sections, cards, skills list, call-to-action buttons)       */
+/*  Loaded after style.css, only by the pages that use these blocks.   */
+/* ================================================================== */
+
+/* ---------- Hero (top of the page) ---------- */
+
+.hero h1 {
+    margin: 18px 0 18px;
+    font-size: clamp(34px, 7vw, 58px);
+    line-height: 1.12;
+    text-wrap: balance; /* avoids a single word alone on the last line */
+}
+
+/* "Available for new projects" pill, with a pulsing dot */
+.status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: fit-content;
+    margin: 22px auto 0;
+    padding: 7px 16px;
+    border: 1px solid rgba(255, 190, 110, 0.35);
+    border-radius: 999px;
+    background: rgba(255, 140, 30, 0.08);
+    font-size: 13px;
+}
+
+.status-dot {
+    flex: none;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #6dffb0;
+    animation: status-ping 2s ease-out infinite;
+}
+
+.status-text {
+    display: inline-block;
+}
+
+@keyframes status-ping {
+    0%   { box-shadow: 0 0 0 0 rgba(109, 255, 176, 0.6); }
+    100% { box-shadow: 0 0 0 10px rgba(109, 255, 176, 0); }
+}
+
+/* The big introduction sentence, centred under the title */
+.prose .lead {
+    max-width: 34em;
+    margin: 0 auto 32px;
+    font-size: 20px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* ---------- Body text ---------- */
+
+.prose p {
+    margin: 0 0 14px;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* ---------- Sections ---------- */
+
+.section {
+    position: relative;
+    margin-top: 60px;
+    padding-top: 44px;
+}
+
+/* Divider: a glowing line that fades out, with a small diamond at its start */
+.section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(255, 190, 110, 0.6), rgba(197, 231, 241, 0.18) 45%, transparent);
+}
+
+.section::after {
+    content: "";
+    position: absolute;
+    top: -4px;
+    left: 0;
+    width: 9px;
+    height: 9px;
+    transform: rotate(45deg);
+    background: var(--accent);
+    box-shadow: 0 0 12px rgba(255, 140, 30, 0.85);
+}
+
+/* Small label above a title: "02 · What I do" */
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+}
+
+.eyebrow::before {
+    content: "";
+    flex: none;
+    width: 28px;
+    height: 2px;
+    background: var(--accent);
+}
+
+.prose h2 {
+    margin: 0 0 20px;
+    font-size: 26px;
+    line-height: 1.25;
+    text-align: left;
+}
+
+/* ---------- Cards (what I do) ---------- */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 28px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.card {
+    position: relative;
+    padding: 20px 18px 18px;
+    border: 1px solid rgba(255, 190, 110, 0.18);
+    border-radius: 12px;
+
+    /* A soft light that follows the cursor (--mx / --my are set by effects.js);
+       resting in the top-right corner when the cursor is elsewhere */
+    background:
+        radial-gradient(circle 180px at var(--mx, 88%) var(--my, 0%), rgba(255, 160, 60, 0.16), transparent 70%),
+        linear-gradient(160deg, rgba(197, 231, 241, 0.07), rgba(197, 231, 241, 0.02));
+
+    transition: border-color 0.2s, box-shadow 0.25s;
+}
+
+/* Coloured top edge, same colours as the blobs */
+.card::before {
+    content: "";
+    position: absolute;
+    top: -1px;
+    left: -1px;
+    right: -1px;
+    height: 3px;
+    border-radius: 12px 12px 0 0;
+    background: linear-gradient(90deg, #ffd740, #ff8c1e 55%, #eb3723);
+}
+
+.card:hover {
+    border-color: rgba(255, 170, 80, 0.55);
+    box-shadow:
+        0 0 0 1px rgba(255, 170, 80, 0.15),
+        0 10px 40px rgba(255, 120, 40, 0.2);
+}
+
+.card-num {
+    margin-bottom: 14px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+}
+
+.card h3 {
+    margin: 0 0 10px;
+    font-size: 17px;
+    line-height: 1.3;
+}
+
+.card p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* ---------- Skills list (label / value) ---------- */
+
+.skills {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 10px 28px;
+    margin: 4px 0 20px;
+    padding: 16px 18px;
+    border-left: 3px solid var(--accent);
+    border-radius: 0 10px 10px 0;
+    background: linear-gradient(90deg, rgba(255, 140, 30, 0.09), rgba(197, 231, 241, 0.03));
+}
+
+.skills dt {
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+.skills dd {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* ---------- Call-to-action link ---------- */
+
+.cta-row {
+    margin-top: 28px;
+}
+
+/* The one solid, bright element of the page: it draws the eye.
+   Its text is normal text (not a cutout), dark on the warm gradient. */
+.cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 26px;
+    border-radius: 10px;
+
+    color: #07184d;
+    font-size: 16px;
+    font-weight: bold;
+
+    background: linear-gradient(110deg, #ffd740, #ff9a2e 55%, #ff6a2a);
+    background-size: 200% 100%;
+
+    box-shadow:
+        inset 0 0 0 1px rgba(255, 228, 160, 0.6),
+        0 8px 28px rgba(255, 130, 40, 0.3);
+
+    animation: cta-glow 3.4s ease-in-out infinite;
+    transition: background-position 0.4s;
+}
+
+.cta::after {
+    content: "→";
+    transition: transform 0.2s;
+}
+
+.cta:hover {
+    background-position: 100% 0;
+    animation-play-state: paused;
+    box-shadow:
+        inset 0 0 0 1px rgba(255, 228, 160, 0.8),
+        0 10px 40px rgba(255, 150, 50, 0.55);
+}
+
+.cta:hover::after {
+    transform: translateX(5px);
+}
+
+@keyframes cta-glow {
+    0%, 100% { box-shadow: inset 0 0 0 1px rgba(255, 228, 160, 0.6), 0 8px 24px rgba(255, 130, 40, 0.25); }
+    50%      { box-shadow: inset 0 0 0 1px rgba(255, 228, 160, 0.6), 0 8px 36px rgba(255, 130, 40, 0.5); }
+}
+
+/* ---------- Phones ---------- */
+
+@media (max-width: 720px) {
+    .prose .lead { font-size: 18px; }
+    .prose h2 { font-size: 22px; }
+
+    .section {
+        margin-top: 40px;
+        padding-top: 32px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .skills {
+        grid-template-columns: 1fr;
+        gap: 2px;
+    }
+
+    .skills dd {
+        margin-bottom: 10px;
+    }
+}

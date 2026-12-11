@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="robots" content="noindex, nofollow"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta content="Placeholder name, applications et sites web sur demande." name="description"/>
+    <meta content="#f7f5f0" name="theme-color"/>
+    <link href="./style.css" rel="stylesheet"/>
+    <link href="./effects.css" rel="stylesheet"/>
+    <!-- Order matters: layout.js, then i18n.js, then the effects -->
+    <script src="layout.js" defer></script>
+    <script src="i18n.js" defer></script>
+    <script src="backgroundBlobs.js" defer></script>
+    <script src="highlightingText.js" defer></script>
+    <script src="effects.js" defer></script>
+    <title>Placeholder name - contact</title>
+</head>
+
+<body data-page="contact">
+    <div class="darkblue-bg">
+        <canvas id="background"></canvas>
+    </div>
+    <div class="blur-bg">
+        <div class="contentWrapper">
+            <div class="greyLayer"></div>
+            <div class="highlightingLight"></div>
+            <div class="contentWrapper2">
+
+                <header class="site-header" id="site-header"></header>
+
+                <main class="page">
+                    <!-- Texts come from i18n.js (keys below), in French and English -->
+                    <h1 class="highlightingText" data-i18n="contact.title"></h1>
+                    <p class="highlightingText" data-if-closed data-i18n="contact.closed"></p>
+                    <p class="highlightingText" data-if-open data-i18n="contact.intro"></p>
+                    <!-- The address (and the mailto: link) come from SITE.email in layout.js -->
+                    <div class="contact-mail" data-if-open>
+                        <a class="mail-link highlightingText" data-mailto data-site="email"></a>
+                    </div>
+                    <p class="highlightingText" data-if-open data-i18n="contact.soon"></p>
+                </main>
+
+                <footer class="site-footer" id="site-footer"></footer>
+
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

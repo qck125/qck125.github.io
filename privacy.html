@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="robots" content="noindex, nofollow"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta content="Placeholder name, applications et sites web sur demande." name="description"/>
+    <meta content="#f7f5f0" name="theme-color"/>
+    <link href="./style.css" rel="stylesheet"/>
+    <link href="./effects.css" rel="stylesheet"/>
+    <!-- Order matters: layout.js, this page's texts, i18n.js, then the effects -->
+    <script src="layout.js" defer></script>
+    <script src="translations/privacy.js" defer></script>
+    <script src="i18n.js" defer></script>
+    <script src="backgroundBlobs.js" defer></script>
+    <script src="highlightingText.js" defer></script>
+    <script src="effects.js" defer></script>
+    <title>Placeholder name - politique de confidentialité</title>
+</head>
+
+<body data-page="privacy">
+    <div class="darkblue-bg">
+        <canvas id="background"></canvas>
+    </div>
+    <div class="blur-bg">
+        <div class="contentWrapper">
+            <div class="greyLayer"></div>
+            <div class="highlightingLight"></div>
+            <div class="contentWrapper2">
+
+                <header class="site-header" id="site-header"></header>
+
+                <main class="page legal">
+                    <!-- Texts come from translations/privacy.js -->
+                    <h1 class="highlightingText" data-i18n="privacy.title"></h1>
+                    <p class="highlightingText" data-i18n="privacy.intro"></p>
+                    <h2 class="highlightingText" data-i18n="privacy.controller.h"></h2>
+                    <p class="highlightingText" data-i18n="privacy.controller.text"></p>
+                    <h2 class="highlightingText" data-i18n="privacy.data.h"></h2>
+                    <h3 class="highlightingText" data-i18n="privacy.contact.h"></h3>
+                    <p class="highlightingText" data-i18n="privacy.contact.text"></p>
+                    <p class="highlightingText" data-i18n="privacy.contact.basis"></p>
+                    <p class="highlightingText" data-i18n="privacy.contact.retention"></p>
+                    <h3 class="highlightingText" data-i18n="privacy.tech.h"></h3>
+                    <p class="highlightingText" data-i18n="privacy.tech.text"></p>
+                    <h2 class="highlightingText" data-i18n="privacy.recipients.h"></h2>
+                    <p class="highlightingText" data-i18n="privacy.recipients.text"></p>
+                    <h2 class="highlightingText" data-i18n="privacy.cookies.h"></h2>
+                    <p class="highlightingText" data-i18n="privacy.cookies.text1"></p>
+                    <p class="highlightingText" data-i18n="privacy.cookies.text2"></p>
+                    <h2 class="highlightingText" data-i18n="privacy.rights.h"></h2>
+                    <p class="highlightingText" data-i18n="privacy.rights.intro"></p>
+                    <ul class="bullets">
+                        <li class="highlightingText" data-i18n="privacy.rights.access"></li>
+                        <li class="highlightingText" data-i18n="privacy.rights.rectify"></li>
+                        <li class="highlightingText" data-i18n="privacy.rights.erase"></li>
+                        <li class="highlightingText" data-i18n="privacy.rights.limit"></li>
+                        <li class="highlightingText" data-i18n="privacy.rights.object"></li>
+                        <li class="highlightingText" data-i18n="privacy.rights.port"></li>
+                    </ul>
+                    <p class="highlightingText" data-i18n="privacy.rights.how"></p>
+                    <p class="highlightingText" data-i18n="privacy.rights.cnil"></p>
+                    <h2 class="highlightingText" data-i18n="privacy.changes.h"></h2>
+                    <p class="highlightingText" data-i18n="privacy.changes.text"></p>
+                    <div class="inline-links"><a class="inline-link highlightingText" href="legal.html" data-i18n="footer.legal"></a></div>
+                    <p class="highlightingText" data-i18n="privacy.updated"></p>
+                    <p class="highlightingText" data-i18n="privacy.note"></p>
+                </main>
+
+                <footer class="site-footer" id="site-footer"></footer>
+
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

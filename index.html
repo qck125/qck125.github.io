@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="robots" content="noindex, nofollow"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta content="Placeholder name, applications et sites web sur demande." name="description"/>
+    <meta content="#f7f5f0" name="theme-color"/>
+    <link href="./style.css" rel="stylesheet"/>
+    <link href="./sections.css" rel="stylesheet"/>
+    <link href="./effects.css" rel="stylesheet"/>
+    <!-- Order matters: layout.js, this page's texts, i18n.js, then the effects -->
+    <script src="layout.js" defer></script>
+    <script src="translations/home.js" defer></script>
+    <script src="i18n.js" defer></script>
+    <script src="backgroundBlobs.js" defer></script>
+    <script src="highlightingText.js" defer></script>
+    <script src="effects.js" defer></script>
+    <title>Placeholder name - page d'accueil</title>
+</head>
+
+<body data-page="home">
+    <div class="darkblue-bg">
+        <canvas id="background"></canvas>
+    </div>
+    <div class="blur-bg">
+        <div class="contentWrapper">
+            <div class="greyLayer"></div>
+            <div class="highlightingLight"></div>
+            <div class="contentWrapper2">
+
+                <header class="site-header" id="site-header"></header>
+
+                <main class="page prose">
+                    <!-- Texts come from translations/home.js (the keys below) -->
+                    <section class="hero">
+                        <div class="status" data-if-open>
+                            <span class="status-dot" aria-hidden="true"></span>
+                            <span class="status-text highlightingText" data-i18n="home.hero.status"></span>
+                        </div>
+                        <h1 class="highlightingText" data-i18n="home.hero.h1"></h1>
+                        <p class="lead highlightingText" data-i18n="home.hero.lead"></p>
+                        <p class="highlightingText" data-i18n="home.hero.p1"></p>
+                        <p class="highlightingText" data-i18n="home.hero.p2"></p>
+                    </section>
+
+                    <section class="section">
+                        <div class="eyebrow highlightingText" data-i18n="home.what.eyebrow"></div>
+                        <h2 class="highlightingText" data-i18n="home.what.h2"></h2>
+                        <ul class="cards">
+                            <li class="card">
+                                <div class="card-num highlightingText">01</div>
+                                <h3 class="highlightingText" data-i18n="home.what.card1.title"></h3>
+                                <p class="highlightingText" data-i18n="home.what.card1.text"></p>
+                            </li>
+                            <li class="card">
+                                <div class="card-num highlightingText">02</div>
+                                <h3 class="highlightingText" data-i18n="home.what.card2.title"></h3>
+                                <p class="highlightingText" data-i18n="home.what.card2.text"></p>
+                            </li>
+                            <li class="card">
+                                <div class="card-num highlightingText">03</div>
+                                <h3 class="highlightingText" data-i18n="home.what.card3.title"></h3>
+                                <p class="highlightingText" data-i18n="home.what.card3.text"></p>
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="section">
+                        <div class="eyebrow highlightingText" data-i18n="home.philosophy.eyebrow"></div>
+                        <h2 class="highlightingText" data-i18n="home.philosophy.h2"></h2>
+                        <p class="highlightingText" data-i18n="home.philosophy.p1"></p>
+                        <p class="highlightingText" data-i18n="home.philosophy.p2"></p>
+                    </section>
+
+                    <section class="section" data-if-open>
+                        <div class="eyebrow highlightingText" data-i18n="home.invitation.eyebrow"></div>
+                        <h2 class="highlightingText" data-i18n="home.invitation.h2"></h2>
+                        <p class="highlightingText" data-i18n="home.invitation.p1"></p>
+                        <p class="highlightingText" data-i18n="home.invitation.p2"></p>
+                        <div class="cta-row"><a class="cta" href="contact.html" data-i18n="home.invitation.cta"></a></div>
+                    </section>
+                </main>
+
+                <footer class="site-footer" id="site-footer"></footer>
+
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
